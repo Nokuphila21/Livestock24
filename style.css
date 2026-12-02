@@ -1,0 +1,325 @@
+
+/* GENERAL STYLING */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #30271f;
+    background-color: #F7F1E7;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* NAVIGATION */
+
+header {
+    background-color: #fff;
+    padding: 18px 7%;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: bold;
+    color: #573725;
+}
+
+.logo span {
+    color: #B96543;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-links a {
+    color: #493c32;
+    font-size: 14px;
+}
+
+.nav-links a:hover {
+    color: #B96543;
+}
+
+.nav-buttons {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.login-btn {
+    color: #573725;
+    font-weight: bold;
+}
+
+.sell-btn, .primary-btn {
+    background-color: #B96543;
+    color: white;
+    padding: 12px 22px;
+    border-radius: 5px;
+}
+
+/* HERO SECTION */
+
+.hero {
+    min-height: 570px;
+    display: flex;
+    align-items: center;
+    padding: 70px 8%;
+    background:
+        linear-gradient(
+            90deg,
+            rgba(35, 25, 17, 0.88),
+            rgba(35, 25, 17, 0.25)
+        ),
+        url("images/hero-cattle.jpg");
+
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.subtitle, .section-label {
+    color: #D7A94B;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: 52px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero-description {
+    max-width: 520px;
+    margin-bottom: 30px;
+    font-size: 16px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.secondary-btn {
+    border: 1px solid white;
+    color: white;
+    padding: 11px 22px;
+    border-radius: 5px;
+}
+
+/* INTRODUCTION */
+
+.intro {
+    padding: 80px 15%;
+    text-align: center;
+}
+
+.intro h2, .section-heading h2 {
+    color: #573725;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.intro p:last-child {
+    max-width: 750px;
+    margin: auto;
+    color: #71665d;
+}
+
+/* MARKETPLACE */
+
+.marketplace {
+    padding: 70px 8%;
+    background-color: #fff;
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 35px;
+    gap: 20px;
+}
+
+.view-all {
+    color: #B96543;
+    font-weight: bold;
+}
+
+.livestock-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.livestock-card {
+    border-radius: 9px;
+    overflow: hidden;
+    background-color: #F7F1E7;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.07);
+}
+
+.animal-image {
+    height: 220px;
+    background-size: cover;
+    background-position: center;
+}
+
+.cattle-image {
+    background-image: url("images/cattle.jpg");
+}
+
+.sheep-image {
+    background-image: url("images/sheep.jpg");
+}
+
+.goats-image {
+    background-image: url("images/goats.jpg");
+}
+
+.animal-details {
+    padding: 22px;
+}
+
+.animal-type {
+    color: #B96543;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.animal-details h3 {
+    color: #573725;
+    margin: 8px 0;
+}
+
+.animal-details p {
+    color: #71665d;
+    font-size: 14px;
+}
+
+.animal-details a {
+    display: inline-block;
+    color: #B96543;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+/* CALL TO ACTION */
+
+.cta {
+    background-color: #573725;
+    text-align: center;
+    padding: 75px 20px;
+    color: white;
+}
+
+.cta h2 {
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.cta p {
+    margin-bottom: 25px;
+}
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    padding: 35px 15px;
+    background-color: #30271f;
+    color: white;
+}
+
+footer h2 {
+    color: #D7A94B;
+    margin-bottom: 8px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 850px) {
+
+    .nav-links {
+        gap: 12px;
+    }
+
+    .livestock-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero h1 {
+        font-size: 42px;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .nav-buttons {
+        justify-content: center;
+    }
+
+    .hero {
+        min-height: 500px;
+        padding: 50px 7%;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .intro {
+        padding: 60px 8%;
+    }
+
+    .section-heading {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .livestock-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .cta h2 {
+        font-size: 25px;
+    }
+}
